@@ -1,0 +1,8 @@
+{
+  "name": "lx-workspace",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
